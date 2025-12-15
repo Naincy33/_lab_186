@@ -1,0 +1,7 @@
+Hall Ticket
+------------
+USN: USN186
+Name: Naincy
+Exam: Semester 3
+Date: 15-Dec-2025
+Venue: Main Auditorium
